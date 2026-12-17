@@ -1,5 +1,6 @@
-# Hi I'm Samuel Nwokolo
-I'm a Veterinary Medicine graduate from the University of Nigeria, Nsukka (UNN) with a growing interest in Data Analytics and its application to business and healthcare.
+**Hi, I'm Samuel Nwokolo**
+
+I'm a Data Analyst and SQL Developer with a background in Veterinary Medicine from the University of Nigeria, Nsukka (UNN). I'm passionate about using Excel, Power BI, and SQL to explore data, solve problems, and generate meaningful insights, particularly in business and healthcare. I enjoy continuous learning, building projects, and sharing knowledge.
 
 ## Tools i work with
 -📊 Microsoft Excel
@@ -15,7 +16,7 @@ I'm a Veterinary Medicine graduate from the University of Nigeria, Nsukka (UNN) 
 
 
 ## Currently Learning
-Advance SQL
+python
 
 ## Lets Connect
 Linkedin  (https://www.linkedin.com/in/nwokolo-samuel-c-477870372)
