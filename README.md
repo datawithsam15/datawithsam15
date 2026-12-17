@@ -11,13 +11,8 @@ I'm a Veterinary Medicine graduate from the University of Nigeria, Nsukka (UNN) 
 
 (https://github.com/datawithsam15/sql_data_warehouse_project)
 
-(https://github.com/datawithsam15/ADDIDAS-SALES-ANALYSIS)
-
-(https://github.com/datawithsam15/FINANACE-ANALYSIS-PROJECT)
-
 (https://github.com/datawithsam15/HOSPITAL-EMERGENCY-ROOM-DASHBOARD/blob/main/README.md)
 
-(https://github.com/datawithsam15/HR-ANALYTIC-DASHBOARD-EXCEL-/blob/main/HR_Data_Excel%20by%20Sam.xlsx)
 
 ## Currently Learning
 Advance SQL
