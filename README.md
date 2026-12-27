@@ -8,11 +8,8 @@ I'm a Data Analyst and SQL Developer with a background in Veterinary Medicine fr
 -📈 Power BI
 
 ## My projects
-(https://github.com/datawithsam15/SALES-ANALYTICS-AND-BUSINESS-PERFORMANCE-DATASET)
 
 (https://github.com/datawithsam15/sql_data_warehouse_project)
-
-(https://github.com/datawithsam15/HOSPITAL-EMERGENCY-ROOM-DASHBOARD/blob/main/README.md)
 
 (https://github.com/datawithsam15/sql_exploratory_data_analysis_project)
 
