@@ -14,6 +14,8 @@ I'm a Data Analyst and SQL Developer with a background in Veterinary Medicine fr
 
 (https://github.com/datawithsam15/HOSPITAL-EMERGENCY-ROOM-DASHBOARD/blob/main/README.md)
 
+(https://github.com/datawithsam15/sql_exploratory_data_analysis_project)
+
 
 ## Currently Learning
 python
