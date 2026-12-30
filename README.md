@@ -12,6 +12,7 @@ I'm a Data Analyst and SQL Developer with a background in Veterinary Medicine fr
 (https://github.com/datawithsam15/sql_data_warehouse_project)
 
 (https://github.com/datawithsam15/sql_exploratory_data_analysis_project)
+(https://github.com/datawithsam15/sales_performance_and_business_intelligence_dashboard)
 
 
 ## Currently Learning
